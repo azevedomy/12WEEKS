@@ -1,0 +1,142 @@
+.detail-subtitle { font-size: 0.8rem; color: var(--text-muted); }
+
+.days-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; margin-bottom: 16px; }
+.day-tile { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 8px; text-align: center; cursor: pointer; }
+.day-tile.selected { border-color: var(--accent); background: rgba(16, 185, 129, 0.12); }
+.day-tile.done { box-shadow: inset 0 -3px 0 var(--accent); }
+.day-tile .d-num { font-size: 0.72rem; color: var(--text-muted); font-weight: 600; }
+.day-tile .d-kcal { font-size: 0.92rem; font-weight: 700; margin: 4px 0 2px; }
+.day-tile .d-tag { font-size: 0.65rem; font-weight: 700; text-transform: uppercase; }
+.d-tag.maint { color: #fbbf24; }
+.d-tag.def { color: #34d399; }
+.d-tag.high { color: #fb7185; }
+
+.balance-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 12px 0; }
+@media (min-width: 560px) { .balance-grid { grid-template-columns: repeat(4, 1fr); } }
+
+.bal-box { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 10px; }
+.bal-box .b-label { font-size: 0.68rem; color: var(--text-muted); text-transform: uppercase; }
+.bal-box .b-main { font-size: 1rem; font-weight: 800; margin-top: 3px; }
+.bal-box .b-sub { font-size: 0.74rem; margin-top: 2px; font-weight: 600; }
+.ok-text { color: #34d399; }
+.warn-text { color: #fbbf24; }
+.over-text { color: #fb7185; }
+.bal-box.over { border-color: rgba(244, 63, 94, 0.7); background: rgba(244, 63, 94, 0.08); }
+
+.logger-panel { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin: 12px 0; }
+.logger-title { font-size: 0.9rem; margin-bottom: 10px; }
+.logger-row { display: grid; grid-template-columns: 1fr 92px auto; gap: 8px; align-items: end; }
+@media (max-width: 520px) { .logger-row { grid-template-columns: 1fr; } }
+
+.custom-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 10px; }
+@media (min-width: 560px) { .custom-grid { grid-template-columns: repeat(5, 1fr); } }
+.btn-add-custom { margin-top: 8px; }
+
+.log-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 12px;
+  margin-top: 8px;
+  font-size: 0.82rem;
+}
+.log-item strong { display: block; }
+.log-item span { color: var(--text-muted); font-size: 0.74rem; }
+
+details.ref-box { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin-top: 12px; }
+details.ref-box-compact { margin-top: 10px; }
+details.ref-box summary { cursor: pointer; font-size: 0.84rem; font-weight: 700; color: var(--text-muted); }
+
+.meal-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-top: 8px; }
+.meal-top { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 0.86rem; margin-bottom: 4px; }
+.meal-kcal { font-size: 0.76rem; color: var(--accent); }
+.meal-items { list-style: none; font-size: 0.8rem; color: #cbd5e1; line-height: 1.4; }
+
+.notes-area {
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.85rem;
+  min-height: 70px;
+  margin-top: 10px;
+  resize: vertical;
+}
+
+/* PESQUISA DE ALIMENTOS (LOCAL + API OPENFOODFACTS) */
+.search-bar-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.search-bar-row input {
+  flex: 1;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+}
+
+.search-status {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+  min-height: 16px;
+}
+
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.search-result-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 0.8rem;
+}
+
+.search-result-info strong {
+  display: block;
+  color: var(--text);
+  font-size: 0.83rem;
+}
+
+.search-result-info span {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+}
+
+.search-badge {
+  display: inline-block;
+  font-size: 0.65rem;
+  padding: 1px 6px;
+  border-radius: 999px;
+  margin-left: 6px;
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+  font-weight: 700;
+}
+
+.search-badge.api {
+  background: rgba(16, 185, 129, 0.2);
+  color: #34d399;
+}
